@@ -47,7 +47,7 @@ Docker is a platform for developing, shipping, and running applications in conta
 ## Project Setup and Launch
 
 
-1 Clone the repository.
+1  Clone the repository.
    Open your terminal and use the following command to download the project:
    `git clone https://github.com/OldFox7322/technical-task-keymark`
    Then, navigate to the project's root directory:
